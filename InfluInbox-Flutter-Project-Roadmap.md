@@ -1,6 +1,6 @@
 ## 🟢 Phase 1: Project & Environment Setup
 
-- [ ] **Create & Initialize Project Repo**
+- [x] **Create & Initialize Project Repo**
     - [x] Create GitHub repo `InfluInbox` (manual or via command).
     - [x] Ask Copilot:  
       `"Create a new Flutter 3.x project named influinbox with null safety and Riverpod for state management."`
