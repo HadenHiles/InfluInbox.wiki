@@ -2,9 +2,9 @@
 
 - [ ] **Create & Initialize Project Repo**
     - [x] Create GitHub repo `InfluInbox` (manual or via command).
-    - [ ] Ask Copilot:  
+    - [x] Ask Copilot:  
       `"Create a new Flutter 3.x project named influinbox with null safety and Riverpod for state management."`
-    - [ ] Ask Copilot:  
+    - [x] Ask Copilot:  
       `"Initialize the repo with a standard .gitignore, README.md, and MIT license."`
 
 - [ ] **Set Up Firebase Project & Services**
