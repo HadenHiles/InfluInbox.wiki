@@ -28,12 +28,12 @@
       `"Give me detailed steps to register OAuth2 apps for Google (Gmail) and Microsoft (Outlook) for use with Firebase Authentication."`
     - [x] Store client IDs/secrets securely for backend config.
 
-- [ ] **Project Structure & Boilerplate**
-    - [ ] Ask Copilot:  
+- [x] **Project Structure & Boilerplate**
+    - [x] Ask Copilot:  
       `"Set up recommended project folders: /lib/features, /lib/services, /lib/models, /lib/providers, /lib/widgets, /lib/utils."`
-    - [ ] Ask Copilot:  
+    - [x] Ask Copilot:  
       `"Add go_router for navigation and show basic router config."`
-    - [ ] Ask Copilot:  
+    - [x] Ask Copilot:  
       `"Add basic Riverpod provider for Auth state."`
 
 ---
