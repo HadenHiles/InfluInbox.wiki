@@ -7,26 +7,26 @@
     - [x] Ask Copilot:  
       `"Initialize the repo with a standard .gitignore, README.md, and MIT license."`
 
-- [ ] **Set Up Firebase Project & Services**
-    - [ ] Create Firebase project `InfluInbox` via [Firebase Console](https://console.firebase.google.com/)
-    - [ ] Enable: Authentication, Firestore, Storage, Functions, Hosting, Cloud Messaging.
-    - [ ] If unsure:  
+- [x] **Set Up Firebase Project & Services**
+    - [x] Create Firebase project `InfluInbox` via [Firebase Console](https://console.firebase.google.com/)
+    - [x] Enable: Authentication, Firestore, Storage, Functions, Hosting, Cloud Messaging.
+    - [x] If unsure:  
       `"Give me step-by-step instructions to set up a Firebase project with Auth, Firestore, Storage, Functions, Hosting, and Cloud Messaging for a Flutter app."`
-    - [ ] Download config files (`google-services.json`, `GoogleService-Info.plist`, web config).
+    - [x] Download config files (`google-services.json`, `GoogleService-Info.plist`, web config).
 
-- [ ] **Configure Firebase in Flutter**
-    - [ ] Ask Copilot:  
+- [x] **Configure Firebase in Flutter**
+    - [x] Ask Copilot:  
       `"Add firebase_core, firebase_auth, cloud_firestore, firebase_storage, firebase_functions, firebase_messaging, firebase_app_check, and firebase_appauth to pubspec.yaml."`
-    - [ ] Ask Copilot:  
+    - [x] Ask Copilot:  
       `"Generate setup code to initialize Firebase for Android, iOS, and web in Flutter. Show platform-specific notes for config files."`
-    - [ ] Place downloaded config files in their respective platform folders.
+    - [x] Place downloaded config files in their respective platform folders.
 
-- [ ] **Enable Google & Microsoft OAuth2 Apps**
-    - [ ] Register Google OAuth2 app (Gmail) and Microsoft OAuth2 app (Outlook).
-    - [ ] Add redirect URIs (Firebase function URLs).
-    - [ ] If unsure:  
+- [x] **Enable Google & Microsoft OAuth2 Apps**
+    - [x] Register Google OAuth2 app (Gmail) and Microsoft OAuth2 app (Outlook).
+    - [x] Add redirect URIs (Firebase function URLs).
+    - [x] If unsure:  
       `"Give me detailed steps to register OAuth2 apps for Google (Gmail) and Microsoft (Outlook) for use with Firebase Authentication."`
-    - [ ] Store client IDs/secrets securely for backend config.
+    - [x] Store client IDs/secrets securely for backend config.
 
 - [ ] **Project Structure & Boilerplate**
     - [ ] Ask Copilot:  
